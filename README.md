@@ -138,6 +138,7 @@ Ce dépôt est aussi une méthode que tout assistant peut suivre : lui donner le
 **Une démonstration, publiée à titre personnel. Elle n'engage aucune institution.**
 
 - **Vérifié :** les deux bases importées et utilisées dans un Grist installé (édition communautaire 1.7.23), carnet et fils compris ; les écrans sur ordinateur et à la taille d'un téléphone ; la préparation essayée sur 392 territoires réels, dont les 100 départements de l'outil voisin. Paris, une seule commune, n'a pas de sens ici.
+- **Rejoué à chaque modification :** les calculs, les bases et tous les écrans, par un robot. [![Essais](https://github.com/SandrineAnne/boussole-de-territoire/actions/workflows/essais.yml/badge.svg)](https://github.com/SandrineAnne/boussole-de-territoire/actions/workflows/essais.yml)
 - **Pas encore vérifié :** l'usage par de vraies équipes, l'accessibilité (aucun audit).
 - **Limites :** distances à vol d'oiseau ; en lisière, les équipements du département voisin ne sont pas comptés ; les petites communes ont beaucoup de « n.d. », pour protéger les personnes.
 
