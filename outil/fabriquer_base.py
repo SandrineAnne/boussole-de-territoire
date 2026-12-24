@@ -92,11 +92,15 @@ function changer(t,id,o){var c=DB[t],i=c.id.indexOf(id);if(i<0)return;Object.key
 return{ready:function(){},docApi:{fetchTable:function(t){return DB[t]?Promise.resolve(JSON.parse(JSON.stringify(DB[t]))):Promise.reject(new Error(t));},
 applyUserActions:function(l){var r=l.map(function(a){return a[0]==='AddRecord'?ajouter(a[1],a[3]):changer(a[1],a[2],a[3]);});garder();return Promise.resolve({retValues:r});}}};})();"""
 
+# La page autonome n'appelle aucun site : le navigateur bloque toute adresse extérieure.
+PROTECTION = '''<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">'''
+
 def apercu(B, chemin):
     """Une page autonome qui imite Grist : elle s'ouvre d'un double-clic ou depuis un site. Le carnet y reste dans le navigateur."""
     col = lambda L: {k: [r.get(k) for r in L] for k in (['id'] + [k for k in L[0] if k != 'id'] if L else ['id'])}
     D = {t: col([dict(r, id=i + 1) for i, r in enumerate(L)]) for t, L in B.items()}
     h = open(ICI + '/boussole.html', encoding='utf-8').read().replace('<script src="grist-plugin-api.js"></script>', '<script>var DB=' + json.dumps(D, ensure_ascii=False).replace('</', '<\\/') + ';' + IMITATION + '</script>')
+    h = h.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + PROTECTION, 1)   # pas dans boussole.html : dans Grist, la page a besoin de Grist
     open(chemin, 'w', encoding='utf-8').write(h)
 
 def grist(B, chemin, nom):
