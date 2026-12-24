@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Boussole de territoire</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="grist-plugin-api.js"></script>
+<style>/*STYLE*/</style></head>
+<body>
+<header id="tete"><b id="marque">Boussole</b><nav id="nav" aria-label="Vues de la Boussole"></nav>
+<label class="vh" for="cherche">Chercher une commune</label><input id="cherche" list="lcom" placeholder="Commune" autocomplete="off"><datalist id="lcom"></datalist></header>
+<p id="bandeau" hidden></p>
+<main>
+<section class="vue" id="v-relief" aria-labelledby="r-titre">
+ <div class="couv"><div class="mots" aria-live="polite"><div class="versants" id="versants" role="group" aria-label="Lire le besoin ou le point d’appui"><button data-v="Besoin">Le besoin</button><button data-v="Appui">Sur quoi s’appuyer</button></div>
+ <h1 id="r-titre"></h1><p class="constat" id="r-constat"></p><div id="r-huit"></div>
+ <div class="gestes"><button class="plein" id="r-suiv"></button><button class="creux" id="r-garde">Garder dans le carnet</button><button class="lien" id="r-prec-b">Revenir</button><span class="fin" id="r-rang"></span></div>
+ <dl><div><dt>Proposition à débattre</dt><dd id="r-prop"></dd></div><div><dt>Politiques concernées</dt><dd id="r-pol" style="font-weight:400"></dd></div></dl>
+ <details><summary><span class="fiab" id="r-fiab"></span> Ce qu’il faut savoir sur ce chiffre</summary><p id="r-prec"></p><p id="r-src"></p></details></div>
+ <figure><figcaption><p id="r-leg"></p><small id="r-ou"></small></figcaption><canvas id="relief" role="img"></canvas></figure></div>
+ <div class="somm"><h2>Tous les constats</h2><p class="chapo">Chaque besoin a son point d’appui. Cliquez sur l’un ou l’autre.</p><ol id="somm"></ol></div>
+</section>
+<section class="vue" id="v-appui"></section><section class="vue" id="v-fil"></section><section class="vue" id="v-croiser"></section><section class="vue" id="v-carnet"></section>
+<footer id="pied"><button class="lien" id="b-methode">Méthode et sources</button><span class="fin">Données par commune, aucune donnée de personne.</span></footer>
+</main>
+<aside id="portrait" aria-label="Portrait" tabindex="-1"></aside><div id="tip" role="presentation"></div><div id="mot" role="status"></div>
+<dialog id="methode"></dialog>
+<script>/*APP*/</script>
+</body></html>

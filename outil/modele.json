@@ -1,0 +1,1076 @@
+{
+ "Indicateurs": [
+  {
+   "Code": "grandage",
+   "Origine": "abs:part_80plus",
+   "Nom": "Habitants de 80 ans et plus",
+   "Versant": "Besoin",
+   "Unite": "%",
+   "Decimales": 1,
+   "Inverse": false,
+   "Phrase": "plus la part des 80 ans et plus est forte",
+   "Source": "Insee, recensement"
+  },
+  {
+   "Code": "seuls",
+   "Origine": "abs:seuls_80plus",
+   "Nom": "Personnes de 80 ans et plus vivant seules",
+   "Versant": "Besoin",
+   "Unite": "%",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus on vit souvent seul après 80 ans",
+   "Source": "Insee, recensement"
+  },
+  {
+   "Code": "releve",
+   "Origine": "age",
+   "Nom": "Habitants de 65 à 79 ans pour un de 80 ans et plus",
+   "Versant": "Appui",
+   "Unite": "",
+   "Decimales": 1,
+   "Inverse": false,
+   "Phrase": "plus les jeunes retraités sont nombreux face aux plus âgés",
+   "Source": "Insee, recensement"
+  },
+  {
+   "Code": "medecin",
+   "Origine": "abs:apl_mg",
+   "Nom": "Consultations de généraliste possibles par an et par habitant",
+   "Versant": "Besoin",
+   "Unite": "",
+   "Decimales": 1,
+   "Inverse": true,
+   "Phrase": "plus le généraliste est difficile d’accès",
+   "Source": "Drees, accès aux soins de ville"
+  },
+  {
+   "Code": "dentiste",
+   "Origine": "abs:apl_dent",
+   "Nom": "Dentistes accessibles pour 100 000 habitants",
+   "Versant": "Besoin",
+   "Unite": "",
+   "Decimales": 0,
+   "Inverse": true,
+   "Phrase": "plus le dentiste est difficile d’accès",
+   "Source": "Drees, accès aux soins de ville"
+  },
+  {
+   "Code": "pharmacie",
+   "Origine": "dist:D307",
+   "Nom": "Distance de la pharmacie la plus proche",
+   "Versant": "Besoin",
+   "Unite": "km",
+   "Decimales": 1,
+   "Inverse": false,
+   "Phrase": "plus la pharmacie est loin",
+   "Source": "Insee, base des équipements"
+  },
+  {
+   "Code": "guichet",
+   "Origine": "dist:A128",
+   "Nom": "Distance de l’espace France services le plus proche",
+   "Versant": "Besoin",
+   "Unite": "km",
+   "Decimales": 1,
+   "Inverse": false,
+   "Phrase": "plus le guichet est loin",
+   "Source": "Insee, base des équipements"
+  },
+  {
+   "Code": "passoires",
+   "Origine": "abs:dpe_fg",
+   "Nom": "Logements classés F ou G",
+   "Versant": "Besoin",
+   "Unite": "%",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus les logements sont froids",
+   "Source": "Ademe, diagnostics énergétiques"
+  },
+  {
+   "Code": "vides",
+   "Origine": "abs:vacance_2ans",
+   "Nom": "Logements privés vides depuis plus de deux ans",
+   "Versant": "Besoin",
+   "Unite": "%",
+   "Decimales": 1,
+   "Inverse": false,
+   "Phrase": "plus il y a de logements vides",
+   "Source": "Lovac"
+  },
+  {
+   "Code": "niveau",
+   "Origine": "abs:niveau_vie_median",
+   "Nom": "Niveau de vie médian",
+   "Versant": "Besoin",
+   "Unite": "€ par an",
+   "Decimales": 0,
+   "Inverse": true,
+   "Phrase": "plus les revenus sont bas",
+   "Source": "Insee, Filosofi"
+  },
+  {
+   "Code": "rsa",
+   "Origine": "abs:rsa",
+   "Nom": "Foyers au RSA pour 100 ménages",
+   "Versant": "Besoin",
+   "Unite": "",
+   "Decimales": 1,
+   "Inverse": false,
+   "Phrase": "plus le RSA est fréquent",
+   "Source": "Caf"
+  },
+  {
+   "Code": "chomage",
+   "Origine": "abs:chomage",
+   "Nom": "Taux de chômage des 15-64 ans",
+   "Versant": "Besoin",
+   "Unite": "%",
+   "Decimales": 1,
+   "Inverse": false,
+   "Phrase": "plus le chômage est élevé",
+   "Source": "Insee, recensement"
+  },
+  {
+   "Code": "diplome",
+   "Origine": "abs:sans_diplome",
+   "Nom": "Personnes sans diplôme",
+   "Versant": "Besoin",
+   "Unite": "%",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus les habitants sans diplôme sont nombreux",
+   "Source": "Insee, recensement"
+  },
+  {
+   "Code": "voiture",
+   "Origine": "abs:sans_voiture",
+   "Nom": "Ménages sans voiture",
+   "Versant": "Besoin",
+   "Unite": "%",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus on vit souvent sans voiture",
+   "Source": "Insee, recensement"
+  },
+  {
+   "Code": "mono",
+   "Origine": "abs:familles_mono",
+   "Nom": "Familles avec un seul parent",
+   "Versant": "Besoin",
+   "Unite": "%",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus un parent élève souvent seul",
+   "Source": "Insee, recensement"
+  },
+  {
+   "Code": "evolution",
+   "Origine": "abs:evol_pop",
+   "Nom": "Évolution annuelle de la population",
+   "Versant": "Besoin",
+   "Unite": "% par an",
+   "Decimales": 1,
+   "Inverse": true,
+   "Phrase": "plus la population recule",
+   "Source": "Insee, recensement"
+  },
+  {
+   "Code": "soignants",
+   "Origine": "eq:D265+D281+D307",
+   "Nom": "Généralistes, infirmiers et pharmacies sur place",
+   "Versant": "Appui",
+   "Unite": "",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus les soignants sont nombreux sur place",
+   "Source": "Insee, base des équipements"
+  },
+  {
+   "Code": "proximite",
+   "Origine": "eq:A128+A206+A207+A208",
+   "Nom": "Guichets sur place : France services, poste",
+   "Versant": "Appui",
+   "Unite": "",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus il y a de guichets sur place",
+   "Source": "Insee, base des équipements"
+  },
+  {
+   "Code": "domicile",
+   "Origine": "eq:D402+D403",
+   "Nom": "Services de soins et d’aide à domicile",
+   "Versant": "Appui",
+   "Unite": "",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus les services à domicile sont présents",
+   "Source": "Insee, base des équipements"
+  },
+  {
+   "Code": "crechelieu",
+   "Origine": "eq:D502+D503+D504+D509",
+   "Nom": "Crèches et lieux pour les tout-petits",
+   "Versant": "Appui",
+   "Unite": "",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus il y a de lieux pour les tout-petits",
+   "Source": "Insee, base des équipements"
+  },
+  {
+   "Code": "loisirs",
+   "Origine": "eq:D505",
+   "Nom": "Accueils de loisirs",
+   "Versant": "Appui",
+   "Unite": "",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus il y a d’accueils de loisirs",
+   "Source": "Insee, base des équipements"
+  },
+  {
+   "Code": "social",
+   "Origine": "eq:D506+D508",
+   "Nom": "Centres sociaux et espaces de vie sociale",
+   "Versant": "Appui",
+   "Unite": "",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus les lieux de vie sociale sont présents",
+   "Source": "Insee, base des équipements"
+  },
+  {
+   "Code": "surplace",
+   "Origine": "abs:travail_commune",
+   "Nom": "Actifs qui travaillent dans leur commune",
+   "Versant": "Appui",
+   "Unite": "%",
+   "Decimales": 0,
+   "Inverse": false,
+   "Phrase": "plus on travaille sur place",
+   "Source": "Insee, recensement"
+  },
+  {
+   "Code": "arrivees",
+   "Origine": "abs:evol_pop",
+   "Nom": "Évolution annuelle de la population",
+   "Versant": "Appui",
+   "Unite": "% par an",
+   "Decimales": 1,
+   "Inverse": false,
+   "Phrase": "plus la commune attire",
+   "Source": "Insee, recensement"
+  }
+ ],
+ "Reperes": [
+  {
+   "Code": "b_aines",
+   "Versant": "Besoin",
+   "Famille": "Grand âge",
+   "Nom": "Le grand âge pèse lourd",
+   "Indicateur": "grandage",
+   "Compare": ">=",
+   "Seuil": 9,
+   "Regle": "au moins 9 habitants sur 100 ont 80 ans et plus",
+   "Principal": true
+  },
+  {
+   "Code": "b_seuls",
+   "Versant": "Besoin",
+   "Famille": "Grand âge",
+   "Nom": "Les aînés vivent seuls",
+   "Indicateur": "seuls",
+   "Compare": ">=",
+   "Seuil": 50,
+   "Regle": "au moins la moitié des 80 ans et plus",
+   "Principal": true
+  },
+  {
+   "Code": "b_medecin",
+   "Versant": "Besoin",
+   "Famille": "Santé",
+   "Nom": "Le généraliste est difficile d’accès",
+   "Indicateur": "medecin",
+   "Compare": "<",
+   "Seuil": 2.5,
+   "Regle": "moins de 2,5 consultations possibles par an et par habitant",
+   "Principal": true
+  },
+  {
+   "Code": "b_dentiste",
+   "Versant": "Besoin",
+   "Famille": "Santé",
+   "Nom": "Le dentiste est difficile d’accès",
+   "Indicateur": "dentiste",
+   "Compare": "<",
+   "Seuil": 35,
+   "Regle": "moins de 35 dentistes accessibles pour 100 000 habitants",
+   "Principal": false
+  },
+  {
+   "Code": "b_pharmacie",
+   "Versant": "Besoin",
+   "Famille": "Distances",
+   "Nom": "La pharmacie est loin",
+   "Indicateur": "pharmacie",
+   "Compare": ">",
+   "Seuil": 5,
+   "Regle": "à plus de 5 km",
+   "Principal": true
+  },
+  {
+   "Code": "b_guichet",
+   "Versant": "Besoin",
+   "Famille": "Distances",
+   "Nom": "Le guichet est loin",
+   "Indicateur": "guichet",
+   "Compare": ">",
+   "Seuil": 8,
+   "Regle": "espace France services à plus de 8 km",
+   "Principal": true
+  },
+  {
+   "Code": "b_voiture",
+   "Versant": "Besoin",
+   "Famille": "Distances",
+   "Nom": "Beaucoup vivent sans voiture",
+   "Indicateur": "voiture",
+   "Compare": ">=",
+   "Seuil": 10,
+   "Regle": "au moins 1 ménage sur 10",
+   "Principal": true
+  },
+  {
+   "Code": "b_passoires",
+   "Versant": "Besoin",
+   "Famille": "Logement",
+   "Nom": "Les logements sont froids",
+   "Indicateur": "passoires",
+   "Compare": ">=",
+   "Seuil": 20,
+   "Regle": "au moins 1 sur 5 est classé F ou G",
+   "Principal": true
+  },
+  {
+   "Code": "b_vides",
+   "Versant": "Besoin",
+   "Famille": "Logement",
+   "Nom": "Des logements restent vides",
+   "Indicateur": "vides",
+   "Compare": ">=",
+   "Seuil": 5,
+   "Regle": "au moins 5 % du parc privé, depuis plus de deux ans",
+   "Principal": false
+  },
+  {
+   "Code": "b_revenus",
+   "Versant": "Besoin",
+   "Famille": "Revenus",
+   "Nom": "Les revenus sont bas",
+   "Indicateur": "niveau",
+   "Compare": "<",
+   "Seuil": 23000,
+   "Regle": "niveau de vie médian sous 23 000 € par an",
+   "Principal": true
+  },
+  {
+   "Code": "b_rsa",
+   "Versant": "Besoin",
+   "Famille": "Revenus",
+   "Nom": "Le RSA est fréquent",
+   "Indicateur": "rsa",
+   "Compare": ">=",
+   "Seuil": 5,
+   "Regle": "au moins 5 ménages sur 100",
+   "Principal": false
+  },
+  {
+   "Code": "b_chomage",
+   "Versant": "Besoin",
+   "Famille": "Emploi",
+   "Nom": "Le chômage est élevé",
+   "Indicateur": "chomage",
+   "Compare": ">=",
+   "Seuil": 11.4,
+   "Regle": "au-dessus de la moyenne française du recensement, 11,4 %",
+   "Principal": false
+  },
+  {
+   "Code": "b_diplome",
+   "Versant": "Besoin",
+   "Famille": "Emploi",
+   "Nom": "Beaucoup n’ont pas de diplôme",
+   "Indicateur": "diplome",
+   "Compare": ">=",
+   "Seuil": 25,
+   "Regle": "au moins 1 personne sur 4",
+   "Principal": false
+  },
+  {
+   "Code": "b_mono",
+   "Versant": "Besoin",
+   "Famille": "Enfance",
+   "Nom": "Un parent élève souvent seul",
+   "Indicateur": "mono",
+   "Compare": ">=",
+   "Seuil": 30,
+   "Regle": "au moins 3 familles sur 10",
+   "Principal": false
+  },
+  {
+   "Code": "b_recul",
+   "Versant": "Besoin",
+   "Famille": "Enfance",
+   "Nom": "La commune perd des habitants",
+   "Indicateur": "evolution",
+   "Compare": "<=",
+   "Seuil": -0.5,
+   "Regle": "au moins 0,5 % de moins par an",
+   "Principal": false
+  },
+  {
+   "Code": "a_releve",
+   "Versant": "Appui",
+   "Famille": "Grand âge",
+   "Nom": "De jeunes retraités nombreux",
+   "Indicateur": "releve",
+   "Compare": ">=",
+   "Seuil": 3,
+   "Regle": "au moins 3 habitants de 65 à 79 ans pour un de 80 ans et plus",
+   "Principal": true
+  },
+  {
+   "Code": "a_soignant",
+   "Versant": "Appui",
+   "Famille": "Santé",
+   "Nom": "Un soignant sur place",
+   "Indicateur": "soignants",
+   "Compare": ">=",
+   "Seuil": 1,
+   "Regle": "généraliste, infirmier ou pharmacie",
+   "Principal": true
+  },
+  {
+   "Code": "a_guichet",
+   "Versant": "Appui",
+   "Famille": "Distances",
+   "Nom": "Un guichet de proximité",
+   "Indicateur": "proximite",
+   "Compare": ">=",
+   "Seuil": 1,
+   "Regle": "France services, bureau, relais ou agence postale",
+   "Principal": true
+  },
+  {
+   "Code": "a_domicile",
+   "Versant": "Appui",
+   "Famille": "Grand âge",
+   "Nom": "Un service à domicile",
+   "Indicateur": "domicile",
+   "Compare": ">=",
+   "Seuil": 1,
+   "Regle": "soins ou aide à domicile, implanté sur place",
+   "Principal": true
+  },
+  {
+   "Code": "a_creche",
+   "Versant": "Appui",
+   "Famille": "Enfance",
+   "Nom": "Un lieu pour les tout-petits",
+   "Indicateur": "crechelieu",
+   "Compare": ">=",
+   "Seuil": 1,
+   "Regle": "crèche, relais ou lieu d’accueil enfants-parents",
+   "Principal": true
+  },
+  {
+   "Code": "a_loisirs",
+   "Versant": "Appui",
+   "Famille": "Enfance",
+   "Nom": "Un accueil de loisirs",
+   "Indicateur": "loisirs",
+   "Compare": ">=",
+   "Seuil": 1,
+   "Regle": "pour les enfants, hors temps scolaire",
+   "Principal": true
+  },
+  {
+   "Code": "a_social",
+   "Versant": "Appui",
+   "Famille": "Revenus",
+   "Nom": "Un lieu de vie sociale",
+   "Indicateur": "social",
+   "Compare": ">=",
+   "Seuil": 1,
+   "Regle": "centre social ou espace de vie sociale",
+   "Principal": true
+  },
+  {
+   "Code": "a_surplace",
+   "Versant": "Appui",
+   "Famille": "Emploi",
+   "Nom": "On travaille sur place",
+   "Indicateur": "surplace",
+   "Compare": ">=",
+   "Seuil": 25,
+   "Regle": "au moins 1 actif sur 4 travaille dans sa commune",
+   "Principal": true
+  },
+  {
+   "Code": "a_arrivees",
+   "Versant": "Appui",
+   "Famille": "Logement",
+   "Nom": "Des habitants arrivent",
+   "Indicateur": "arrivees",
+   "Compare": ">=",
+   "Seuil": 0.3,
+   "Regle": "au moins 0,3 % de plus par an",
+   "Principal": false
+  }
+ ],
+ "Reponses": [
+  {
+   "Besoin": "b_aines",
+   "Appui": "a_releve",
+   "Idee": "Inviter les jeunes retraités à préparer la suite avec les plus âgés : conduite, voisinage, petits travaux."
+  },
+  {
+   "Besoin": "b_aines",
+   "Appui": "a_domicile",
+   "Idee": "Préparer les tournées de demain avec le service à domicile voisin."
+  },
+  {
+   "Besoin": "b_seuls",
+   "Appui": "a_releve",
+   "Idee": "De jeunes retraités rendent visite à leurs voisins, avec une association qui organise."
+  },
+  {
+   "Besoin": "b_seuls",
+   "Appui": "a_social",
+   "Idee": "Faire du lieu de vie sociale un rendez-vous fixe, avec un trajet proposé."
+  },
+  {
+   "Besoin": "b_seuls",
+   "Appui": "a_loisirs",
+   "Idee": "Un déjeuner par semaine à la cantine ou à l’accueil de loisirs, entre générations."
+  },
+  {
+   "Besoin": "b_medecin",
+   "Appui": "a_soignant",
+   "Idee": "Un premier repérage chez l’infirmier ou le pharmacien, avec téléconsultation."
+  },
+  {
+   "Besoin": "b_medecin",
+   "Appui": "a_guichet",
+   "Idee": "Une salle de téléconsultation au guichet le plus proche."
+  },
+  {
+   "Besoin": "b_dentiste",
+   "Appui": "a_soignant",
+   "Idee": "Un dépistage simple, une fois par an, chez le soignant le plus proche."
+  },
+  {
+   "Besoin": "b_dentiste",
+   "Appui": "a_creche",
+   "Idee": "Parler des dents dès la crèche, avec les parents."
+  },
+  {
+   "Besoin": "b_pharmacie",
+   "Appui": "a_domicile",
+   "Idee": "Les médicaments voyagent avec la tournée du service à domicile, selon des règles écrites."
+  },
+  {
+   "Besoin": "b_pharmacie",
+   "Appui": "a_guichet",
+   "Idee": "Étudier un dépôt au guichet, organisé avec le pharmacien."
+  },
+  {
+   "Besoin": "b_guichet",
+   "Appui": "a_guichet",
+   "Idee": "Une permanence des droits au bureau ou à l’agence de poste."
+  },
+  {
+   "Besoin": "b_guichet",
+   "Appui": "a_social",
+   "Idee": "Aider aux démarches dans le lieu de vie sociale, un après-midi par semaine."
+  },
+  {
+   "Besoin": "b_voiture",
+   "Appui": "a_releve",
+   "Idee": "Des conducteurs bénévoles défrayés, portés par une association."
+  },
+  {
+   "Besoin": "b_voiture",
+   "Appui": "a_surplace",
+   "Idee": "Partager les trajets avec ceux qui travaillent déjà sur place."
+  },
+  {
+   "Besoin": "b_passoires",
+   "Appui": "a_arrivees",
+   "Idee": "Proposer un conseil de rénovation au moment de l’achat."
+  },
+  {
+   "Besoin": "b_passoires",
+   "Appui": "a_domicile",
+   "Idee": "L’aide à domicile signale les logements froids, avec l’accord des personnes."
+  },
+  {
+   "Besoin": "b_vides",
+   "Appui": "a_arrivees",
+   "Idee": "Montrer les maisons vides aux familles qui cherchent."
+  },
+  {
+   "Besoin": "b_vides",
+   "Appui": "a_surplace",
+   "Idee": "Loger près de leur travail ceux qui viennent de loin."
+  },
+  {
+   "Besoin": "b_revenus",
+   "Appui": "a_social",
+   "Idee": "Vérifier les droits de chacun, au lieu de vie sociale le plus proche."
+  },
+  {
+   "Besoin": "b_revenus",
+   "Appui": "a_guichet",
+   "Idee": "Proposer un point sur les droits lors d’une autre démarche."
+  },
+  {
+   "Besoin": "b_rsa",
+   "Appui": "a_surplace",
+   "Idee": "Un premier contrat dans une entreprise du secteur."
+  },
+  {
+   "Besoin": "b_rsa",
+   "Appui": "a_social",
+   "Idee": "Un premier rendez-vous dans un lieu de vie sociale plutôt qu’au bureau."
+  },
+  {
+   "Besoin": "b_chomage",
+   "Appui": "a_surplace",
+   "Idee": "Des visites courtes chez les employeurs voisins."
+  },
+  {
+   "Besoin": "b_chomage",
+   "Appui": "a_domicile",
+   "Idee": "Former aux métiers du domicile ceux qui cherchent un travail près de chez eux."
+  },
+  {
+   "Besoin": "b_diplome",
+   "Appui": "a_social",
+   "Idee": "Des ateliers de lecture et de numérique au lieu de vie sociale."
+  },
+  {
+   "Besoin": "b_diplome",
+   "Appui": "a_loisirs",
+   "Idee": "Encadrer à l’accueil de loisirs : premier engagement, premier diplôme."
+  },
+  {
+   "Besoin": "b_mono",
+   "Appui": "a_creche",
+   "Idee": "Des places d’accueil aux horaires décalés."
+  },
+  {
+   "Besoin": "b_mono",
+   "Appui": "a_loisirs",
+   "Idee": "Un accueil du matin et du soir, ouvert aux communes voisines."
+  },
+  {
+   "Besoin": "b_recul",
+   "Appui": "a_loisirs",
+   "Idee": "Un accueil partagé entre plusieurs villages, pour donner envie de rester."
+  },
+  {
+   "Besoin": "b_recul",
+   "Appui": "a_arrivees",
+   "Idee": "Demander à la commune voisine ce qui a fait venir des familles."
+  }
+ ],
+ "Croisements": [
+  {
+   "Famille_1": "Grand âge",
+   "Famille_2": "Santé",
+   "Idee": "Le médecin, l’infirmière et l’aide à domicile dans la même tournée."
+  },
+  {
+   "Famille_1": "Grand âge",
+   "Famille_2": "Distances",
+   "Idee": "Le guichet qui vient à la maison, le même jour que l’aide à domicile."
+  },
+  {
+   "Famille_1": "Grand âge",
+   "Famille_2": "Logement",
+   "Idee": "Une seule visite pour rénover, adapter et prévenir la chute."
+  },
+  {
+   "Famille_1": "Grand âge",
+   "Famille_2": "Revenus",
+   "Idee": "Repérer les droits non demandés par les aînés modestes lors d’une autre démarche."
+  },
+  {
+   "Famille_1": "Grand âge",
+   "Famille_2": "Emploi",
+   "Idee": "Former aux métiers du domicile ceux qui cherchent un travail près de chez eux."
+  },
+  {
+   "Famille_1": "Grand âge",
+   "Famille_2": "Enfance",
+   "Idee": "Un même lieu pour garder les enfants et faire déjeuner les aînés."
+  },
+  {
+   "Famille_1": "Santé",
+   "Famille_2": "Distances",
+   "Idee": "Une consultation itinérante les jours de marché, avec le guichet."
+  },
+  {
+   "Famille_1": "Santé",
+   "Famille_2": "Logement",
+   "Idee": "Loger internes et remplaçants dans des logements vides du bourg."
+  },
+  {
+   "Famille_1": "Santé",
+   "Famille_2": "Revenus",
+   "Idee": "Proposer un bilan de santé au moment d’ouvrir les droits au RSA."
+  },
+  {
+   "Famille_1": "Santé",
+   "Famille_2": "Emploi",
+   "Idee": "Des parcours d’insertion qui commencent par les dents, la vue et le dos."
+  },
+  {
+   "Famille_1": "Santé",
+   "Famille_2": "Enfance",
+   "Idee": "Un bilan de santé à l’école, là où les médecins manquent."
+  },
+  {
+   "Famille_1": "Distances",
+   "Famille_2": "Logement",
+   "Idee": "Rénover d’abord les logements vides proches des services."
+  },
+  {
+   "Famille_1": "Distances",
+   "Famille_2": "Revenus",
+   "Idee": "Un coup de pouce au trajet pour les foyers au RSA : permis, voiture partagée, transport à la demande."
+  },
+  {
+   "Famille_1": "Distances",
+   "Famille_2": "Emploi",
+   "Idee": "Relier les arrêts de car aux lieux de formation."
+  },
+  {
+   "Famille_1": "Distances",
+   "Famille_2": "Enfance",
+   "Idee": "Ouvrir le car scolaire aux familles sans voiture."
+  },
+  {
+   "Famille_1": "Logement",
+   "Famille_2": "Revenus",
+   "Idee": "Rénover en priorité chez ceux qui cumulent froid et bas revenus."
+  },
+  {
+   "Famille_1": "Logement",
+   "Famille_2": "Emploi",
+   "Idee": "Des chantiers d’insertion pour remettre en état les logements vides."
+  },
+  {
+   "Famille_1": "Logement",
+   "Famille_2": "Enfance",
+   "Idee": "Des logements-relais pour les parents seuls, au cœur des bourgs."
+  },
+  {
+   "Famille_1": "Revenus",
+   "Famille_2": "Emploi",
+   "Idee": "Une seule personne pour les droits et pour l’emploi."
+  },
+  {
+   "Famille_1": "Revenus",
+   "Famille_2": "Enfance",
+   "Idee": "Ouvrir les droits des parents seuls dès la première visite de la PMI."
+  },
+  {
+   "Famille_1": "Emploi",
+   "Famille_2": "Enfance",
+   "Idee": "Des places de crèche réservées à ceux qui reprennent un emploi."
+  }
+ ],
+ "Constats": [
+  {
+   "Ordre": 1,
+   "Theme": "Vue d’ensemble",
+   "Versant": "Besoin",
+   "Repere": "",
+   "Indicateur": "cumul_besoins",
+   "Titre": "Les difficultés s’additionnent surtout côté {groupe}.",
+   "Constat": "Huit difficultés sont comptées dans chaque commune. {n} communes sur {N} en réunissent au moins cinq, dont {trois}.",
+   "Politiques": "Toutes",
+   "Proposition": "Commencer par un rendez-vous commun : une seule table pour l’autonomie, la santé et le logement."
+  },
+  {
+   "Ordre": 1,
+   "Theme": "Vue d’ensemble",
+   "Versant": "Appui",
+   "Repere": "",
+   "Indicateur": "cumul_appuis",
+   "Titre": "Des points d’appui existent déjà.",
+   "Constat": "Huit points d’appui sont comptés de la même façon. {n} communes en réunissent au moins cinq, dont {trois}.",
+   "Politiques": "Toutes",
+   "Proposition": "Demander à ces communes ce qui marche chez elles, avant d’inventer autre chose."
+  },
+  {
+   "Ordre": 2,
+   "Theme": "Vieillir chez soi",
+   "Versant": "Besoin",
+   "Repere": "b_seuls",
+   "Indicateur": "seuls",
+   "Titre": "{part}, on vit souvent seul après 80 ans.",
+   "Constat": "{n} communes sur {N} sont concernées. À {un}, {v1} % des 80 ans et plus vivent seuls.",
+   "Politiques": "Autonomie, vie locale",
+   "Proposition": "Une visite par semaine à chaque personne qui le souhaite."
+  },
+  {
+   "Ordre": 2,
+   "Theme": "Vieillir chez soi",
+   "Versant": "Appui",
+   "Repere": "a_releve",
+   "Indicateur": "releve",
+   "Titre": "De jeunes retraités peuvent passer le relais.",
+   "Constat": "Dans {n} communes, il y a au moins trois habitants de 65 à 79 ans pour un de 80 ans et plus. C’est le cas à {trois}.",
+   "Politiques": "Autonomie, vie associative",
+   "Proposition": "Demander à ces habitants ce qu’ils aimeraient faire, et avec qui."
+  },
+  {
+   "Ordre": 3,
+   "Theme": "Vieillir chez soi",
+   "Versant": "Besoin",
+   "Repere": "b_pharmacie",
+   "Indicateur": "pharmacie",
+   "Titre": "{part}, la pharmacie est à plus de cinq kilomètres.",
+   "Constat": "{n} communes sur {N}, et {hab} habitants. La plus éloignée est {un} : {v1} km à vol d’oiseau.",
+   "Politiques": "Santé, autonomie",
+   "Proposition": "Faire voyager les médicaments avec une tournée qui existe déjà."
+  },
+  {
+   "Ordre": 3,
+   "Theme": "Vieillir chez soi",
+   "Versant": "Appui",
+   "Repere": "a_domicile",
+   "Indicateur": "domicile",
+   "Titre": "Des services passent déjà à la maison.",
+   "Constat": "{n} communes accueillent un service de soins ou d’aide à domicile, dont {trois}.",
+   "Politiques": "Autonomie, santé",
+   "Proposition": "Réunir ces services pour voir quelles tournées se croisent."
+  },
+  {
+   "Ordre": 4,
+   "Theme": "Se soigner",
+   "Versant": "Besoin",
+   "Repere": "b_medecin",
+   "Indicateur": "medecin",
+   "Titre": "{part}, voir un généraliste est difficile.",
+   "Constat": "{n} communes sur {N} ont moins de 2,5 consultations possibles par an et par habitant. La plus en peine est {un} : {v1}.",
+   "Politiques": "Santé, attractivité",
+   "Proposition": "Préparer l’arrivée des internes : logement, tutorat, local partagé."
+  },
+  {
+   "Ordre": 4,
+   "Theme": "Se soigner",
+   "Versant": "Appui",
+   "Repere": "a_soignant",
+   "Indicateur": "soignants",
+   "Titre": "Des soignants sont déjà sur place.",
+   "Constat": "{n} communes sur {N} ont au moins un généraliste, un infirmier ou une pharmacie. En tête : {trois}.",
+   "Politiques": "Santé",
+   "Proposition": "S’appuyer sur l’infirmier et le pharmacien pour le premier repérage."
+  },
+  {
+   "Ordre": 5,
+   "Theme": "Trouver un guichet",
+   "Versant": "Besoin",
+   "Repere": "b_guichet",
+   "Indicateur": "guichet",
+   "Titre": "{part}, le guichet est à plus de huit kilomètres.",
+   "Constat": "{n} communes sur {N}, et {hab} habitants. La plus éloignée est {un} : {v1} km.",
+   "Politiques": "Proximité, accès aux droits",
+   "Proposition": "Un guichet qui tourne, financé ensemble, à jour et heure fixes."
+  },
+  {
+   "Ordre": 5,
+   "Theme": "Trouver un guichet",
+   "Versant": "Appui",
+   "Repere": "a_guichet",
+   "Indicateur": "proximite",
+   "Titre": "Un guichet est parfois déjà au village.",
+   "Constat": "{n} communes ont au moins un guichet sur place, dont {trois}.",
+   "Politiques": "Proximité",
+   "Proposition": "Ajouter une permanence des droits là où un guichet est déjà ouvert."
+  },
+  {
+   "Ordre": 6,
+   "Theme": "Se loger",
+   "Versant": "Besoin",
+   "Repere": "b_passoires",
+   "Indicateur": "passoires",
+   "Titre": "{part}, un logement sur cinq est difficile à chauffer.",
+   "Constat": "{n} communes sur {N}. À {un}, {v1} % des logements examinés sont classés F ou G.",
+   "Politiques": "Habitat, santé",
+   "Proposition": "Un même conseil pour rénover, adapter et payer moins."
+  },
+  {
+   "Ordre": 6,
+   "Theme": "Se loger",
+   "Versant": "Appui",
+   "Repere": "a_arrivees",
+   "Indicateur": "arrivees",
+   "Titre": "Des habitants arrivent : c’est le moment de rénover.",
+   "Constat": "{n} communes gagnent au moins 0,3 % d’habitants par an, dont {trois}.",
+   "Politiques": "Habitat, attractivité",
+   "Proposition": "Proposer un rendez-vous de conseil à chaque nouvel acheteur."
+  },
+  {
+   "Ordre": 7,
+   "Theme": "Vivre avec peu",
+   "Versant": "Besoin",
+   "Repere": "b_revenus",
+   "Indicateur": "niveau",
+   "Titre": "{part}, la moitié des habitants vit avec moins de 23 000 € par an.",
+   "Constat": "{n} communes sur {N}. Le niveau de vie le plus bas est à {un} : {v1} € par an.",
+   "Politiques": "Solidarités, accès aux droits",
+   "Proposition": "Vérifier les droits de chacun lors d’une démarche ordinaire."
+  },
+  {
+   "Ordre": 7,
+   "Theme": "Vivre avec peu",
+   "Versant": "Appui",
+   "Repere": "a_social",
+   "Indicateur": "social",
+   "Titre": "Des lieux où l’on entre sans raison.",
+   "Constat": "{n} communes ont un centre social ou un espace de vie sociale, dont {trois}.",
+   "Politiques": "Solidarités, vie locale",
+   "Proposition": "Y tenir une permanence des droits, sans rendez-vous."
+  },
+  {
+   "Ordre": 8,
+   "Theme": "Travailler",
+   "Versant": "Besoin",
+   "Repere": "b_chomage",
+   "Indicateur": "chomage",
+   "Titre": "{part}, le chômage dépasse la moyenne française.",
+   "Constat": "{n} communes sur {N}. Le taux le plus haut est à {un} : {v1} %.",
+   "Politiques": "Insertion, emploi",
+   "Proposition": "Partir des métiers qui recrutent sur place, dont l’aide à domicile."
+  },
+  {
+   "Ordre": 8,
+   "Theme": "Travailler",
+   "Versant": "Appui",
+   "Repere": "a_surplace",
+   "Indicateur": "surplace",
+   "Titre": "On peut encore travailler près de chez soi.",
+   "Constat": "Dans {n} communes, au moins un actif sur quatre travaille là où il habite. En tête : {trois}.",
+   "Politiques": "Emploi, économie",
+   "Proposition": "Des visites courtes chez les employeurs voisins."
+  },
+  {
+   "Ordre": 9,
+   "Theme": "Grandir",
+   "Versant": "Besoin",
+   "Repere": "b_mono",
+   "Indicateur": "mono",
+   "Titre": "{part}, un parent élève souvent seul.",
+   "Constat": "{n} communes sur {N} comptent au moins trois familles monoparentales sur dix. C’est le plus fréquent à {un} : {v1} %.",
+   "Politiques": "Enfance, insertion",
+   "Proposition": "Des horaires d’accueil pensés pour ceux qui n’ont pas de relais."
+  },
+  {
+   "Ordre": 9,
+   "Theme": "Grandir",
+   "Versant": "Appui",
+   "Repere": "a_creche",
+   "Indicateur": "crechelieu",
+   "Titre": "Des lieux existent pour les tout-petits.",
+   "Constat": "{n} communes ont une crèche, un relais ou un lieu d’accueil, dont {trois}.",
+   "Politiques": "Enfance",
+   "Proposition": "Ouvrir quelques places aux communes voisines, avec une participation partagée."
+  },
+  {
+   "Ordre": 10,
+   "Theme": "Grandir",
+   "Versant": "Besoin",
+   "Repere": "b_recul",
+   "Indicateur": "evolution",
+   "Titre": "{part}, la population recule.",
+   "Constat": "{n} communes sur {N} perdent au moins 0,5 % d’habitants par an. La baisse est la plus forte à {un} : {v1} % par an.",
+   "Politiques": "Attractivité, enfance",
+   "Proposition": "Regarder à plusieurs communes ce qui fait partir, et ce qui retient."
+  },
+  {
+   "Ordre": 10,
+   "Theme": "Grandir",
+   "Versant": "Appui",
+   "Repere": "a_loisirs",
+   "Indicateur": "loisirs",
+   "Titre": "Des accueils de loisirs sont déjà ouverts.",
+   "Constat": "{n} communes en ont au moins un, dont {trois}.",
+   "Politiques": "Enfance, vie locale",
+   "Proposition": "Un accueil partagé entre plusieurs villages."
+  }
+ ],
+ "Fils": [
+  {
+   "Nom": "Vieillir chez soi",
+   "Phrase": "Pouvoir rester où l’on vit, sans être ni seul ni loin de tout.",
+   "Conditions": "b_aines,b_seuls,b_medecin,b_pharmacie,b_guichet,b_passoires",
+   "Minimum": 5,
+   "Politiques": "Autonomie, santé, habitat, proximité",
+   "Proposition": "Une visite, un diagnostic avec les habitants, puis un engagement écrit par commune.",
+   "Origine": "Modèle"
+  },
+  {
+   "Nom": "Grandir ici",
+   "Phrase": "Là où les familles ont le moins de solutions près de chez elles.",
+   "Conditions": "b_mono,b_revenus,b_chomage,b_diplome,b_recul,b_guichet",
+   "Minimum": 5,
+   "Politiques": "Enfance, insertion, accès aux droits",
+   "Proposition": "Un accueil, des droits et un emploi, au même endroit et le même jour.",
+   "Origine": "Modèle"
+  },
+  {
+   "Nom": "Vivre au chaud",
+   "Phrase": "Des logements froids, des revenus modestes, et personne pour aider.",
+   "Conditions": "b_passoires,b_revenus,b_seuls",
+   "Minimum": 3,
+   "Politiques": "Habitat, solidarités",
+   "Proposition": "Une seule visite, trois réponses : factures, travaux, droits.",
+   "Origine": "Modèle"
+  },
+  {
+   "Nom": "Sans voiture",
+   "Phrase": "Loin de tout, et sans moyen d’y aller.",
+   "Conditions": "b_voiture,b_pharmacie,b_guichet,b_medecin",
+   "Minimum": 3,
+   "Politiques": "Mobilités, santé, proximité",
+   "Proposition": "Faire venir les services, avant de faire déplacer les personnes.",
+   "Origine": "Modèle"
+  },
+  {
+   "Nom": "Ce qui tient",
+   "Phrase": "Les communes où les points d’appui se rejoignent.",
+   "Conditions": "a_releve,a_soignant,a_guichet,a_domicile,a_creche,a_loisirs,a_social,a_surplace",
+   "Minimum": 6,
+   "Politiques": "Toutes",
+   "Proposition": "Leur demander d’accueillir ce que les voisines n’ont pas.",
+   "Origine": "Modèle"
+  },
+  {
+   "Nom": "Par où commencer",
+   "Phrase": "Un vrai besoin, et déjà de quoi agir.",
+   "Conditions": "b_seuls,b_medecin,b_passoires,b_revenus,a_releve,a_soignant,a_guichet,a_loisirs",
+   "Minimum": 7,
+   "Politiques": "Toutes",
+   "Proposition": "Essayer ici d’abord : le besoin est là, les partenaires aussi.",
+   "Origine": "Modèle"
+  }
+ ]
+}
