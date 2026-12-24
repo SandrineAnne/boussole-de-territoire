@@ -8,7 +8,7 @@ Rien à installer, aucun compte. Deux territoires inventés, une intercommunalit
 
 **Chaque besoin y a son point d'appui. Chaque proposition est à débattre.**
 
-> 🔵 **Démonstration.** Une innovation pour montrer le champ des possibles. Aucune équipe ne l'a encore éprouvée sur un vrai projet.
+> 🔵 **Démonstration.** Elle montre le champ des possibles, pas encore le nord : aucune équipe ne l'a éprouvée sur un vrai projet.
 >
 > Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/boussole-de-territoire/issues) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 
