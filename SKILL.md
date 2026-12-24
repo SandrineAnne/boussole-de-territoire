@@ -1,6 +1,6 @@
 ---
 name: boussole-de-territoire
-description: Fabrique la Boussole d'une intercommunalité ou d'un petit département dans Grist - relief des besoins, points d'appui, fils rouges, croisements, carnet - à partir de données publiques par commune. À utiliser pour préparer des politiques publiques locales, croiser des besoins sociaux par commune, adapter ou enrichir une Boussole existante, ou vérifier qu'un indicateur communal est fiable.
+description: Fabrique la Boussole d'une intercommunalité ou d'un petit département dans Grist - relief des besoins, points d'appui, fils rouges, croisements, carnet - à partir de données publiques par commune. À utiliser pour préparer un projet de territoire, un diagnostic (analyse des besoins sociaux, convention territoriale globale, contrat local de santé) ou des politiques publiques locales, croiser des besoins par commune, adapter ou enrichir une Boussole existante, ou vérifier qu'un indicateur communal est fiable.
 ---
 
 # Boussole de territoire
@@ -13,7 +13,7 @@ Livrer une base Grist où chaque besoin a son point d'appui, et chaque propositi
 2. **Repérer, pas classer.** Un seuil simple, le même partout, écrit en clair. Pas de note, pas de palmarès de communes.
 3. **Le script calcule, une personne écrit.** Les phrases fabriquées sont des brouillons : les faire relire une par une par quelqu'un qui connaît le territoire.
 4. **Aucune donnée de personne.** Refuser tout fichier où une ligne est un habitant, un élève, un bénéficiaire ou un agent. Une donnée interne n'entre qu'en total, sans case de moins de onze personnes, avec l'avis du délégué à la protection des données.
-5. **Un outil pour toute l'assemblée.** Pas de texte qui vante ou juge une action passée. Avant une élection, renvoyer vers le service juridique.
+5. **Un outil partagé.** Le même pour tous les élus et tous les services. Pas de texte qui vante ou juge une action passée ; pas de document politique.
 6. **Dire ce qui a été vérifié et ce qui ne l'a pas été.**
 
 ## Le chemin

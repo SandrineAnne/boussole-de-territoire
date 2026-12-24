@@ -9,6 +9,10 @@ Dans `modele.json`, chaque repère a `Compare`, `Seuil` et `Regle`. Changer les 
 
 `Principal` : le repère compte dans la vue d'ensemble. En garder huit besoins et huit appuis environ, de politiques variées.
 
+Dans Grist, tout est dans la page « Seuils » :
+
+![La table des seuils dans Grist : nom affiché, indicateur, comparaison, seuil, règle en clair](../images/grist-seuils.webp)
+
 ## Une bonne phrase
 - Le titre dit quelque chose, sans sigle ni « indice ».
 - Le constat tient en deux ou trois phrases, avec un ou deux nombres.

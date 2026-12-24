@@ -1,38 +1,82 @@
 # Boussole de territoire : où sont les besoins, et sur quoi s'appuyer juste à côté
 
-[![Relief d'un département inventé : les lignes montent et passent à l'orange là où les difficultés s'additionnent. Une rivière bleue le traverse](images/accueil.webp)](https://sandrineanne.github.io/boussole-de-territoire/demo/haute-morvine.html)
+[![Le relief d'un département inventé se lève, passe à l'orange là où les difficultés s'additionnent, puis bascule au vert pour montrer les points d'appui](images/relief-anime.webp)](https://sandrineanne.github.io/boussole-de-territoire/)
 
-La Boussole aide une intercommunalité ou un petit département à préparer ses choix. **Chaque besoin y a son point d'appui.** Chaque proposition est à débattre.
+## [➜ Essayer tout de suite : sandrineanne.github.io/boussole-de-territoire](https://sandrineanne.github.io/boussole-de-territoire/)
+
+Rien à installer, aucun compte. Deux territoires inventés, une intercommunalité et un petit département, à parcourir comme s'ils étaient vrais.
+
+**Chaque besoin y a son point d'appui. Chaque proposition est à débattre.**
+
+## À quoi ça sert
+
+| Pour… | La Boussole apporte |
+|---|---|
+| **Un projet de territoire** | Une première image partagée, avant les ateliers : les besoins et les forces de chaque commune |
+| **Un diagnostic** : analyse des besoins sociaux, convention territoriale globale, contrat local de santé, habitat | Les mêmes chiffres pour tous, avec leur source, et les communes où ils se croisent |
+| **Une réunion de maires** | Une question à la fois, et une carte qui fait parler |
+| **Faire travailler deux services ensemble** | Les communes où leurs sujets se rencontrent |
+| **Choisir où essayer** | Les lieux où le besoin est réel et où les partenaires sont déjà là |
 
 ## Deux territoires inventés, à utiliser tout de suite
 
 | Val de Lirelle | Haute-Morvine |
 |---|---|
-| ![Relief du Val de Lirelle, 26 communes](images/interco.webp) | ![Relief de la Haute-Morvine, 148 communes](images/departement.webp) |
+| [![Relief du Val de Lirelle, 26 communes](images/interco.webp)](https://sandrineanne.github.io/boussole-de-territoire/demo/val-de-lirelle.html) | [![Relief de la Haute-Morvine, 148 communes](images/departement.webp)](https://sandrineanne.github.io/boussole-de-territoire/demo/haute-morvine.html) |
 | **Une intercommunalité** : 26 communes, 21 500 habitants | **Un petit département** : 148 communes, 131 000 habitants |
 | [➜ **Essayer en ligne**](https://sandrineanne.github.io/boussole-de-territoire/demo/val-de-lirelle.html) | [➜ **Essayer en ligne**](https://sandrineanne.github.io/boussole-de-territoire/demo/haute-morvine.html) |
 | [⬇ **Télécharger la base Grist**](https://github.com/SandrineAnne/boussole-de-territoire/raw/main/bases/val-de-lirelle.grist) | [⬇ **Télécharger la base Grist**](https://github.com/SandrineAnne/boussole-de-territoire/raw/main/bases/haute-morvine.grist) |
 
-**En ligne** : rien à installer, rien n'est envoyé ; le carnet reste dans le navigateur.
-**Dans Grist** : « Ajouter », « Importer un document », choisir le fichier, ouvrir la page « Boussole ». Tout s'y modifie : phrases, seuils, chiffres.
+**En ligne** : rien n'est envoyé ; le carnet reste dans le navigateur.
+**Dans Grist** : « Ajouter », « Importer un document », choisir le fichier, ouvrir la page « Boussole ».
 
 Communes, limites, rivières et chiffres : tout y est inventé. Aucun nom n'est celui d'une commune française.
 
-## Ce qu'on y fait
+## Visite en images
 
-**À chaque besoin, un appui tout près.** On choisit un besoin ; la carte montre la commune la plus proche où une réponse existe déjà.
+### Un besoin, puis ce sur quoi s'appuyer
+Le même territoire, vu de ses deux versants.
 
-![Carte : des points orange, les communes qui ont le besoin, reliés par un trait aux communes turquoise où l'appui existe](images/appui.webp)
+| Le besoin | Sur quoi s'appuyer |
+|---|---|
+| ![Relief orange : les communes où l'on vit souvent seul après 80 ans](images/versant-besoin.webp) | ![Relief vert : les communes où de jeunes retraités peuvent passer le relais](images/versant-appui.webp) |
 
-**Des fils rouges.** On coche ce qui doit se croiser au même endroit ; un fil relie les communes concernées.
+### Tous les constats, d'un coup d'œil
+![Liste de petits reliefs, par chapitre : chaque besoin en orange est suivi de son point d'appui en vert](images/constats.webp)
+
+### À chaque besoin, un appui tout près
+On choisit un besoin ; la carte montre la commune la plus proche où une réponse existe déjà.
+
+![Carte : des points orange, les communes qui ont le besoin, reliés par un trait aux communes vertes où l'appui existe](images/appui.webp)
+
+### Des fils rouges
+On coche ce qui doit se croiser au même endroit ; un fil relie les communes concernées.
 
 ![Carte du Val de Lirelle : un fil orange relie quatre communes à l'est](images/fil.webp)
 
-**Là où deux besoins se rencontrent.** Les nœuds orange dépassent de loin le hasard : deux politiques gagnent à y travailler ensemble.
+### Là où deux besoins se rencontrent
+Les nœuds orange dépassent de loin le hasard : deux politiques gagnent à y travailler ensemble.
 
 ![Grille triangulaire de besoins, avec des ronds orange aux croisements les plus fréquents](images/croiser.webp)
 
-**Un carnet.** Les pistes gardées en route arrivent dans une table, avec la suite donnée.
+### Le portrait d'une commune, et le carnet
+| Un clic sur une commune | Les pistes gardées en route |
+|---|---|
+| ![Portrait de Croicheville : ses points d'appui, ses besoins, et l'appui le plus proche pour chacun](images/portrait.webp) | ![Le carnet : trois pistes, avec la proposition, les lieux et la suite donnée](images/carnet.webp) |
+
+### Sur téléphone, et la nuit
+| ![Trois écrans de téléphone : l'accueil, la carte des appuis, le portrait d'une commune](images/telephone.webp) | ![La Boussole en mode sombre](images/nuit.webp) |
+|---|---|
+
+## Comment ça marche
+
+![Quatre étapes : des données publiques, deux commandes, une base Grist, la Boussole](images/schema.webp)
+
+Dans Grist, tout se corrige sans programmer : les phrases, les seuils, les chiffres.
+
+| La Boussole dans Grist | Les phrases de l'accueil |
+|---|---|
+| ![La page Boussole ouverte dans Grist, avec le menu des autres pages à gauche](images/grist-boussole.webp) | ![La table des constats : une ligne par phrase, à relire et à corriger](images/grist-constats.webp) |
 
 ## L'installer pour son territoire
 
@@ -69,7 +113,7 @@ Tout est dans les pages de la base Grist.
 
 - **Repérer, pas classer.** Un seuil simple, le même partout. Pas de note, pas de palmarès.
 - **Aucune donnée de personne.** Seulement des totaux par commune. Sous 500 habitants, un déménagement change un pourcentage : c'est écrit sur la page.
-- **Un outil pour tous les élus.** Il décrit des besoins ; il ne vante ni ne juge une action passée. En période électorale, faire valider son usage et sa diffusion par le service juridique.
+- **Un outil partagé.** Le même pour tous les élus et tous les services. Il décrit des besoins ; il ne vante ni ne juge une action passée.
 
 ## Avant d'ajouter un chiffre
 

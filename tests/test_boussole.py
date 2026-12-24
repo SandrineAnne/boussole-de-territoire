@@ -56,8 +56,10 @@ if sync_playwright:
                     if x.evaluate('document.documentElement.scrollWidth') > l + 1: err.append(v + ' : déborde')
                 x.click('#nav [data-v=appui]')
                 for i in range(x.evaluate("document.querySelectorAll('#a-b option').length")): x.select_option('#a-b', index=i)
-                x.click('#a-garde'); x.wait_for_timeout(150); x.reload(); x.wait_for_timeout(1500)
-                if x.inner_text('#nav [data-v=carnet]') != 'Carnet (1)': err.append('le carnet ne se garde pas')
+                x.click('#a-garde'); x.wait_for_timeout(300); x.reload()
+                try: x.wait_for_function("(document.querySelector('#nav [data-v=carnet]')||{}).textContent==='Carnet (1)'", timeout=9000)
+                except Exception: err.append('le carnet ne se garde pas')
+                x.wait_for_timeout(700)
                 x.click('#nav [data-v=relief]')
                 for c in bases[n]['Communes']:
                     x.fill('#cherche', c['Nom']); x.keyboard.press('Enter')
