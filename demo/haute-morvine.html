@@ -463,4 +463,4 @@ var TABLES=['Reglages','Communes','Indicateurs','Reperes','Reponses','Croisement
 if(window.grist&&grist.ready){grist.ready({requiredAccess:'full'});Promise.all(TABLES.map(lireTable)).then(function(l){var T={};TABLES.forEach(function(n,i){T[n]=l[i];});T.Constats.forEach(function(c){c.Regard=c.Indicateur;});
  if(!T.Communes.length){$('mot').textContent='Les tables de la base ne sont pas lisibles. Dans Grist, ouvrir les réglages de ce widget et choisir « Accès complet au document ».';$('mot').classList.add('on');return;}lancer(T);});}
 </script>
-<script>setTimeout(function(){document.getElementById('bandeau').insertAdjacentHTML('beforeend',' <a href="../index.html">Les deux territoires</a>, <a href="../bases/haute-morvine.grist" download>télécharger cette base Grist</a>.');},900);</script></body></html>
+<script>setTimeout(function(){document.getElementById('bandeau').insertAdjacentHTML('beforeend',' <a href="../index.html">Les deux territoires</a>, <a href="../bases/haute-morvine.grist" download>télécharger cette base Grist</a>. <a href="https://sandrineanne.github.io/ecrire/?outil=boussole">Un mot pour l’atelier ?</a>');},900);</script></body></html>
