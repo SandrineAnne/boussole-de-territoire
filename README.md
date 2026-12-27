@@ -11,6 +11,8 @@ Rien à installer, aucun compte. Deux territoires inventés, une intercommunalit
 > 🔵 **Démonstration.** Elle montre le champ des possibles, pas encore le nord : aucune équipe ne l'a éprouvée sur un vrai projet.
 >
 > Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/boussole-de-territoire/issues) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
+>
+> **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#boussole).
 
 ## À quoi ça sert
 
