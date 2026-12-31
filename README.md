@@ -12,6 +12,8 @@ Rien à installer, aucun compte. Deux territoires inventés, une intercommunalit
 >
 > Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/?outil=boussole), sans compte, ou [ouvrir un ticket](https://github.com/SandrineAnne/boussole-de-territoire/issues) (compte GitHub gratuit nécessaire) : une correction peut arriver le jour même. [Ce que veut dire cet état](https://sandrineanne.github.io/#ou-en-sont-les-outils).
 >
+> **Une base déjà remplie ?** [Elle continue de marcher : quoi faire, et quoi ne pas faire](https://sandrineanne.github.io/mettre-a-jour/#autres).
+>
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#boussole).
 
 ## À quoi ça sert
