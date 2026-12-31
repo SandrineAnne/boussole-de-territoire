@@ -1,5 +1,13 @@
 # Boussole de territoire : où sont les besoins, et sur quoi s'appuyer juste à côté
 
+<p align="center">
+<a href="https://sandrineanne.github.io/boussole-de-territoire/"><img src="https://sandrineanne.github.io/images/boutons/ouvrir.png" width="205" alt="Ouvrir l'outil, sans compte"></a>
+<a href="https://sandrineanne.github.io/mettre-a-jour/#autres"><img src="https://sandrineanne.github.io/images/boutons/mettre-a-jour.png" width="205" alt="Mettre à jour, pas à pas, sans rien casser"></a>
+<a href="https://sandrineanne.github.io/ecrire/?outil=boussole"><img src="https://sandrineanne.github.io/images/boutons/aide.png" width="205" alt="Poser une question sur une carte postale"></a>
+</p>
+
+<p align="center"><b>Première visite ici ?</b> Rien à comprendre, rien à casser, pas de compte à créer. <a href="https://sandrineanne.github.io/premiere-visite/">GitHub, en deux minutes</a></p>
+
 [![Le relief d'un département inventé se lève, passe à l'orange là où les difficultés s'additionnent, puis bascule au vert pour montrer les points d'appui](images/relief-anime.webp)](https://sandrineanne.github.io/boussole-de-territoire/)
 
 ## [➜ Essayer tout de suite : sandrineanne.github.io/boussole-de-territoire](https://sandrineanne.github.io/boussole-de-territoire/)
